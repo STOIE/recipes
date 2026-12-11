@@ -1,14 +1,14 @@
-### Celery Salt
+## Celery Salt
 
-#### Ingredients
+### Ingredients
 
 * 1 part celery seed powder
 * 2 parts table salt
 
 
-### Texas Style Chili Powder
+## Texas Style Chili Powder
 
-#### Ingredients
+### Ingredients
 
 *Makes: 470ml*
 
