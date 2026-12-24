@@ -31,16 +31,17 @@
 
 #### Ingredients
 
-*Makes: Enough for one big turkey*
+*Makes: 800ml*
+*Recommend 200ml per large turkey*
 
-* 2 tablespoons table salt
-* 1/2 cup honey powder
-* 2 tablespoons sweet paprika
-* 1 tablespoons chilli powder
-* 1/2 tablespoon fine ground black pepper
-* 1/2 tablespoon garlic powder
-* 1/4 tablespoon onion powder
-* 1/4 teaspoon cayenne powder
+* 1/2 cup table salt
+* 2 cup honey powder
+* 1/2 cup sweet paprika
+* 1/4 cup texas chilli powder (see recipe)
+* 2 tablespoons fine ground black pepper
+* 2 tablespoons garlic powder
+* 1 tablespoon onion powder
+* 1 teaspoon cayenne powder
 
 ### Meat Church: Bird Baptism Brine
 
@@ -57,6 +58,8 @@
 * 3/4 cup table salt
 * 3/4 cup brown sugar
 * 4 cloves garlic smashed
+
+---
 
 ## Meatheads
 
@@ -80,6 +83,7 @@
 * 2 tablespoons onion powder
 * 1 tablespoon rosemary powder (or fine ground)
 
+---
 
 ## Random
 
