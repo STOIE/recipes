@@ -32,7 +32,7 @@
 #### Ingredients
 
 *Makes: 800ml*
-*Recommend 200ml per large turkey*
+*, recommend 200ml per large turkey*
 
 * 1/2 cup table salt
 * 2 cup honey powder
