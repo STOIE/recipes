@@ -4,8 +4,8 @@
 
 * 1000 grams original digestives biscuits
 * 800 grams condensed milk
-* 8 tablespoons cocoa powder
-* 8 tablespoons rum
+* 1/2 cup cocoa powder
+* 1/2 cup rum
 * 350 grams (5-6 cups) desiccated coconut (can used shredded if desiccated not available)
 
 **plus an additional:**
