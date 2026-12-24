@@ -251,7 +251,7 @@ When selecting yoghurt, you can select a thicker yoghurt than the cosistency des
 * 3 tablespoons greek yogurt
 * 2 teaspoons lemon juice
 * 1 tablespoon olive oil
-* 1/2 teaspoon za'atar spice blend
+* 1/2 teaspoon za'atar spice blend (see recipe under spices)
 
 
 #### Method
