@@ -35,7 +35,7 @@
 *, recommend 200ml per large turkey*
 
 * 1/2 cup table salt
-* 2 cup honey powder
+* 2 cups (~300g) honey powder
 * 1/2 cup sweet paprika
 * 1/4 cup texas chilli powder (see recipe)
 * 2 tablespoons fine ground black pepper
