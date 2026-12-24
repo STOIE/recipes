@@ -37,7 +37,7 @@
 * 1/2 cup table salt
 * 2 cups (~300g) honey powder
 * 1/2 cup sweet paprika
-* 1/4 cup texas chilli powder (see recipe)
+* 1/4 cup texas chilli powder (see recipe under spices)
 * 2 tablespoons fine ground black pepper
 * 2 tablespoons garlic powder
 * 1 tablespoon onion powder
